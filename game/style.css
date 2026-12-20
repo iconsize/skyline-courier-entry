@@ -1,0 +1,19 @@
+/* Skyline Courier — Dawn Patrol. Full-window canvas, no external assets. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; height: 100%;
+  background: #0b1626; overflow: hidden;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+#stage {
+  position: fixed; inset: 0;
+  display: flex; align-items: center; justify-content: center;
+  background: radial-gradient(120% 90% at 50% 0%, #16304f 0%, #0b1626 70%);
+}
+canvas#game {
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  display: block; cursor: crosshair;
+  box-shadow: 0 18px 60px rgba(0,0,0,.55);
+}
+#fallback { color: #e8f2fb; text-align: center; padding: 2rem; }
